@@ -1,0 +1,87 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    /* Center the app */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+    background-color: rgb(101, 78, 117);
+}
+.app {
+    background: rgb(203, 214, 217);
+    padding: 20px;
+    width: 320px;
+    border-radius: 10px;
+    text-align: center;
+}
+.search-box {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+.search-box input {
+    flex: 1;
+    padding: 6px;
+}
+.search-box button {
+    padding: 6px 10px;
+    cursor: pointer;
+}
+.loading {
+    display: none;
+    font-weight: bold;
+}
+
+.weather-card {
+    display: none;
+}
+/* Better background */
+body {
+    background: linear-gradient(to right, #0e111e, #2daaaa);
+}
+
+/* App shadow */
+.app {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Buttons style */
+.search-box button {
+    border: none;
+    background: #637c89;
+    color: rgb(8, 6, 12);
+    border-radius: 5px;
+}
+
+.search-box button:hover {
+    background: #378da4;
+}
+
+/* Weather card spacing */
+.weather-card {
+    margin-top: 15px;
+}
+
+.weather-card img {
+    width: 80px;
+    height: 80px;
+}
+
+/* Details text */
+.details p {
+    margin: 4px 0;
+    font-size: 14px;
+}
+
+/* Loading animation feel */
+.loading {
+    color: #0b0c0c;
+}
+
+
+
+
